@@ -3,7 +3,7 @@
 	"exclude": ["build"],
 	"compilerOptions": {
 		"lib": ["DOM", "DOM.Iterable", "ES2023"],
-		"types": ["vite/client"],
+		"types": ["vite/client", "node"],
 		"target": "ES2023",
 		"moduleResolution": "bundler",
 		"module": "preserve",
